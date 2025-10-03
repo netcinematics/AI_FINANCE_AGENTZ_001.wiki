@@ -57,13 +57,51 @@ Institution workflow.
 Portfolio analysis 
 
 Persona of institutional investor
- use trusted data from S&P Global, LSEG Datastream, Cboe, Nasdaq,  
-Reveal insights not noise
+ use trusted data from 
 
-Knowledge Graph dashboard
-Explore market relationships 
+- S&P Global, 
+- LSEG, 
+- Cboe, 
+- Nasdaq,  
+
+DataSource
+Market Metrics - LSEG Datastream
+Analyst Estimates (IBES) - LSEG Datastream
+US Macroeconomics
+LSEG Datastream
+Sentiment & Positioning
+LSEG Datastream
+Sector & Thematic Indicators
+LSEG Datastream
+Real-Time Prices
+Cboe
+News
+Dow Jones · MT Newswires · Benzinga
+Company Financial Statements
+S&P Global
+Company Key Developments
+S&P Global
+Earnings Transcripts
+S&P Global
+Company Earnings Coverage
+Benzinga
+Global Macroeconomics
+FRED · World Bank · IMF
+Macroeconomic Releases
+Benzinga
+Company Presentations
+Quartr
+Company Filings
+EDGAR
+Prediction Markets
+Polymarket
+
+
+Compare market relationships 
 S&P vs Russel
- Uncover hidden themes, and market events.
+ Uncover hidden themes, 
+
+and market events.
 
 Analytic accuracy across best of breed data sources.
 
@@ -74,4 +112,33 @@ What are high quality questions?
 Bull case bear case thesis .
 
 Stock picks and sector picks
+
+Compelling stories, narratives - for in-depth analysis.
+
+Analyze SEC filings, 
+
+Report on earnings transcripts, 
+
+automate chart analysis,
+
+generate data-driven trade signals,
+
+and search investor presentations 
+
+Screen, spot market patterns, 
+
+Follow sentiment alerts.
+
+complex market scenario models
+
+Strategy thesis.
+
+OCR?
+
+- visa vs circle
+- eth vs BTC
+- alt season analysis 
+- unicorn lists
+
+Chartbook?
 
