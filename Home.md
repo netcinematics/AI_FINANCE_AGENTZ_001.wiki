@@ -67,3 +67,9 @@ ai stock picking
 52 week high 
 
 ANALYSIS, newbie and dropouts.
+
+20 week moving average crossover.
+
+## Downturn signals: 
+
+Payems crossover.
