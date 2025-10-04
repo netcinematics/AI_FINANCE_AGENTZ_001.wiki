@@ -1,10 +1,13 @@
-# AI_FINANCE_VOCABULARY_001
+# AI_FINANCE_VOCAB_001
 
 Prediction Accuracy rate.
 
 in-depth analysis 
 
 Shine a light on the market to determine recommendations.
+
+Scale in schedules.
+Scale out schedules.
 
 Past performance data mining
 
