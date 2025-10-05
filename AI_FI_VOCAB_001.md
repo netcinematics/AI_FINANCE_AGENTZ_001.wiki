@@ -1,5 +1,7 @@
 # AI_FINANCE_VOCABULARY_001
 
+Words that define AI vocabulary and topic FOCUS.
+
 Prediction Accuracy rate.
 
 in-depth analysis 
