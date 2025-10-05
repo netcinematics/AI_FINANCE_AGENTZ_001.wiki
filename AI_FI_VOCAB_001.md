@@ -201,4 +201,29 @@ conversational interface
 
  provide general market insights and clarify trends, not to offer specific investment advice.
 
+
+Market sentiment.
+overbought oversold RSI.
+percent above position.
+alerts for ath and
+bottom zone of take profits.
+
+buy zone and sell zones
+
+market research 
+thorough market examination 
+
+ai stock picking
+
+52 week high 
+
+ANALYSIS, newbie and dropouts.
+
+20 week moving average crossover.
+
+## Downturn signals: 
+
+Payems crossover.
+
+Comparing the most recent share price to the 200 day moving average can also be a useful technical analysis technique 
  
