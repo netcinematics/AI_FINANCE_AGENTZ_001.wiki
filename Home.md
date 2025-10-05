@@ -2,7 +2,7 @@
 
 ## Welcome to AI_FINANCE_AGENTZ_001
 
-> How to build AI FINANCE AGENTS, with rapidly advancing AGENTIC TOOLS - like ChatGPT, Anthropic, Perplexity, and Google Gemini.
+> How to craft an AI ASSISTANT for FINANCE DASHBOARD ANALYTICS - using SEED FILES and PROMPT PRIMING, data mining and VISUALIZATION strategy - for FREE - in Google GEMINI.
 
 ____
 
@@ -11,6 +11,7 @@ ____
 #### education topics
 
 Charts
+Snp vs russle
 Percent after shutdown rate cut
 Mean return
 Data mining
