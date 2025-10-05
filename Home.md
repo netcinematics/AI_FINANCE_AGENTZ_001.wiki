@@ -13,7 +13,6 @@ ____
 Charts
 Percent after shutdown rate cut
 Mean return
-Probably performance 
 Data mining
 TGT charts
 Market edge
@@ -21,22 +20,24 @@ Highlight dislocations
 Market trends
 Notification of events
 Persona
-Accuracy, best breed data sources
+Accuracy, 
+best breed data sources
 Transparency of source
 Quality questions
 6 12 month horizon 
 Sector, sudden slowdown %
 Sudden pop %
-Costco. J&J 
 Spread compression or widening.
-walmart absolute positive return
+absolute positive return
 Robust returns during RECESSION.
 Growth rate to snap
 Growth percent
 Read balance sheet
 Low debt
-Conference call homework transcripts 
-CFO forecast. Sets boundaries.
+Conference call 
+homework transcripts 
+CFO forecast. 
+Sets boundaries.
 Exceed expectations 
 miss expectations.
 Zeitgeist of analyst
@@ -62,7 +63,7 @@ bottom zone of take profits.
 buy zone and sell zones
 
 market research 
-thorpugh market examination 
+thorough market examination 
 
 ai stock picking
 
