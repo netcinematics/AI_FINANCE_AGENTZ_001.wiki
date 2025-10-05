@@ -191,3 +191,6 @@ AI assistant. This conversational interface
 not to offer specific investment advice.
 
 Comparing the most recent share price to the 200 day moving average can also be a useful technical analysis technique 
+
+Seasonality of business cycle. 
+Predictions.
