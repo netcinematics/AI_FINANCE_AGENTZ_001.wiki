@@ -2,11 +2,11 @@
 
 Words that define AI vocabulary and topic FOCUS.
 
+____
+
 Prediction Accuracy rate.
 
-in-depth analysis 
 
-Shine a light on the market to determine recommendations.
 
 Past performance data mining
 
