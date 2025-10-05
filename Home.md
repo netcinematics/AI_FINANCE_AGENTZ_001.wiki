@@ -75,3 +75,5 @@ ANALYSIS, newbie and dropouts.
 ## Downturn signals: 
 
 Payems crossover.
+
+Comparing the most recent share price to the 200 day moving average can also be a useful technical analysis technique 
