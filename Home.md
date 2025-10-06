@@ -149,3 +149,8 @@ Payems crossover.
 
 share price % above 200 day 
 Or % above 20 week moving average technical analysis
+
+Leading indicators report
+
+Including symbols moving before others.
+Buzz mstr 
