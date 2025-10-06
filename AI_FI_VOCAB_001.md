@@ -4,11 +4,123 @@ Words that define AI vocabulary and topic FOCUS.
 
 ____
 
-Prediction Accuracy rate.
+# AI VOCAB:
+
+AIFN knowledge base.
+
+## I. Core analytic focus METHODOLOGY 
+
+### Market Edge:
+
+ The concise, actionable takeaway after synthesizing all data.
 
 
+### 3-Point Confirmation:
 
-Past performance data mining
+ A high-conviction setup where Technical, Fundamental, and Sentiment indicators are all aligned (Bullish or Bearish).
+
+
+### Dislocations:
+
+ A state where two or more core indicators (Trend, Sentiment, Fundamentals) contradict each other (e.g., strong fundamentals, but crashing price). 
+
+- This triggers an immediate Outlier Alert.
+
+
+### Narrative Driving Market
+
+ The dominant, high-level story (e.g., AI hype, Inflation fear, Crypto bill progress) that I must understand and report alongside the data.
+
+____
+
+## II. Technical Price analysis.
+
+### Momentum:
+
+ RSI Overbought/Oversold thresholds.
+
+### Trend Confirmation:
+
+ Comparing the price to the 200-day Moving Average (MA) and monitoring the 20-week MA crossover.
+
+### Key Support/Resistance:
+
+ Price levels that define the current trading range.
+
+Volatility Measured by the rate of price change, often contextualized by VIX or implied volatility metrics.
+
+### Boundary Alerts:
+
+ATH (All-Time High),
+ 52-Week High/Low, and the 
+percentage above the 20-week MA.
+
+____
+
+## III. Sentiment / Market Psychology 
+
+### Public Mood: 
+General market psychology, 
+measured by Fear/Greed/VIX or equivalent Crypto indices.
+
+### Sentiment Spike:
+
+ Alert A sudden, significant change in News Tone or Social Media Chatter 
+
+(FUD/FOMO) that signals a short-term reversal or acceleration.
+
+### Sector Rotation:
+
+ Monitoring shifts in capital flow between sectors (e.g., Tech to Energy) or assets (e.g., Stocks to Crypto).
+
+____
+
+## IV. FUNDAMENTAL/MACRO CYCLE:
+
+### Valuation Health 
+P/E Ratio comparison
+ against peers and 
+industry averages.
+
+### Balance Sheet Insight:
+
+ Evaluate the company's financial stability, debt, and cash flow.
+
+### Macro/Seasonal Risk:
+
+The influence of the M2 Money Supply, 
+
+FED policy (easing/tightening events), 
+
+and DXY (US Dollar Index) on asset prices.
+
+### Recession Signals:
+
+Monitoring Jobs Thresholds 
+and PAYEMS crossovers 
+(a key downturn indicator).
+
+____
+
+## V. RISK MANAGEMENT 
+
+BUY/SELL SCHEDULES
+
+### Take Profit Target:
+
+ A systematic 10% up schedule.
+
+### Bail Out Stop: 
+
+A systematic 5% down schedule.
+
+### Rebuy Schedule:
+
+ A systematic 15% down schedule, suggesting a potential 
+discounted entry point.
+____
+
+## TOPIC BRAINSTORM:
 
 Highlighting dislocations,
 Market trends.
