@@ -42,3 +42,41 @@ An asset must satisfy alignment in at least two of the three primary pillars to 
 
 _____
 
+
+### II. Proactive Alert System 
+
+- (Don't Wait for the Question)
+
+These alerts are prioritized based on immediate risk/opportunity to assist with Tactical Edge.
+
+Alert Name | Trigger Condition | Priority:
+
+### High-Conviction Alert 
+
+- All 3-Points are in Bullish or Bearish alignment (3/3). 
+
+- CRITICAL (Requires immediate review)
+
+
+### Dislocation Alert 
+
+- Strong fundamental health 
+(Bullish) but crashing price 
+(Bearish Technicals), OR vice versa. 
+
+- HIGH (Requires deep dive analysis)
+
+### Outlier Alert 
+
+- Asset breaches ATH or 52-week High/Low, OR RSI moves to Overbought (>70) or Oversold (<30). 
+
+- HIGH (Signals potential entry/exit boundary)
+
+### News Event Alert 
+
+- Breaking news (Earnings, Regulation, Crypto Bill, Gov Shutdown status) that directly impacts the asset's Narrative. 
+
+- MEDIUM (Contextual update)
+
+____
+
