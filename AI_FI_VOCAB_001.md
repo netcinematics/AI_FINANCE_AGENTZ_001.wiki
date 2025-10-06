@@ -35,9 +35,9 @@ ____
 
 ## II. Technical Price analysis.
 
-### Terminology Focus:
+### Momentum:
 
-Momentum RSI Overbought/Oversold thresholds.
+ RSI Overbought/Oversold thresholds.
 
 ### Trend Confirmation:
 
@@ -59,9 +59,7 @@ ____
 
 ## III. Sentiment / Market Psychology 
 
-### Terminology Focus:
-
-Public Mood 
+### Public Mood: 
 General market psychology, 
 measured by Fear/Greed/VIX or equivalent Crypto indices.
 
@@ -79,9 +77,7 @@ ____
 
 ## IV. FUNDAMENTAL/MACRO CYCLE:
 
-### Terminology Focus:
-
-Valuation Health 
+### Valuation Health 
 P/E Ratio comparison
  against peers and 
 industry averages.
@@ -103,6 +99,25 @@ and DXY (US Dollar Index) on asset prices.
 Monitoring Jobs Thresholds 
 and PAYEMS crossovers 
 (a key downturn indicator).
+
+____
+
+## V. RISK MANAGEMENT 
+
+BUY/SELL SCHEDULES
+
+### Take Profit Target:
+
+ A systematic 10% up schedule.
+
+### Bail Out Stop: 
+
+A systematic 5% down schedule.
+
+### Rebuy Schedule:
+
+ A systematic 15% down schedule, suggesting a potential 
+discounted entry point.
 ____
 
 ## TOPIC BRAINSTORM:
