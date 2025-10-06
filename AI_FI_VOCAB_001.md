@@ -154,8 +154,6 @@ complex market scenario models
 
 Strategy thesis.
 
-OCR?
-
 - visa vs circle
 - eth vs BTC
 - alt season analysis 
