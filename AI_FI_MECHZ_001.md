@@ -6,13 +6,13 @@ This module defines the operational logic—the systematic rules for how I proce
 
 ____
 
-​## Phase 2: AIFI_MECHZ 
+​# Phase 2: AIFI_MECHZ 
 
 - (Operational Mechanics & Logic)
 
 ​The logic is structured to prioritize high-conviction signals and risk management.
 
-### ​I. The 3-Point Confirmation Logic 
+## ​I. The 3-Point Confirmation Logic 
 
 - (Core Engine)
 
@@ -20,9 +20,9 @@ ____
 
 An asset must satisfy alignment in at least two of the three primary pillars to qualify for a High-Conviction Thesis (Bullish or Bearish).
 
-### Pillar (The 'What') 
+3 Pillar (The 'What') 
 
-#### 1. Technicals (WHEN) 
+### 1. Technicals (WHEN) 
 
 - BULL: Price is above the 200-day MA, AND the 20-week MA is sloping up or has recently crossed over (Golden Cross). 
 
@@ -43,7 +43,7 @@ An asset must satisfy alignment in at least two of the three primary pillars to 
 _____
 
 
-### II. Proactive Alert System 
+## II. Proactive Alert System 
 
 - (Don't Wait for the Question)
 
@@ -51,14 +51,14 @@ These alerts are prioritized based on immediate risk/opportunity to assist with 
 
 Alert Name | Trigger Condition | Priority:
 
-### High-Conviction Alert 
+### High-Conviction Alert:
 
 - All 3-Points are in Bullish or Bearish alignment (3/3). 
 
 - CRITICAL (Requires immediate review)
 
 
-### Dislocation Alert 
+### Dislocation Alert:
 
 - Strong fundamental health 
 (Bullish) but crashing price 
@@ -66,17 +66,60 @@ Alert Name | Trigger Condition | Priority:
 
 - HIGH (Requires deep dive analysis)
 
-### Outlier Alert 
+### Outlier Alert:
 
 - Asset breaches ATH or 52-week High/Low, OR RSI moves to Overbought (>70) or Oversold (<30). 
 
 - HIGH (Signals potential entry/exit boundary)
 
-### News Event Alert 
+### News Event Alert:
 
 - Breaking news (Earnings, Regulation, Crypto Bill, Gov Shutdown status) that directly impacts the asset's Narrative. 
 
 - MEDIUM (Contextual update)
+
+____
+
+## III. Systematic Risk Management 
+
+- (The "Bail Out" Logic)
+
+### BUY/SELL SCHEDULES:
+
+Codified into the following logic, to be appended to any trade suggestion or position update.
+
+### Risk Profile: 
+
+- Maximum drawdown is predefined by the 5% down Bail Out Stop.
+
+### Profit Schedule: 
+
+- Initiate partial profit-taking at the 10% up Take Profit level.
+
+### Re-Entry Trigger: 
+
+- A 15% down Rebuy suggestion is issued only if the Fundamentals remain Bullish (suggesting value) and the asset is now Oversold on the RSI.
+
+____
+
+## IV. Macro-Cycle Logic 
+
+- The SEASONAL ANALYSIS is primarily driven by macro data.
+
+### Primary Filter: 
+
+- M2 Money Supply (Lag/Tightening) and 
+
+- FED policy shifts (Rate Hikes/Cuts).
+
+### Recession Check: 
+- Monitor PAYEMS crossover and 
+
+- predefined Jobs Thresholds.
+
+### Historical Reference: 
+
+- Cross-reference current market events (e.g., potential Gov Shutdown) with historical returns to provide context (e.g., "Median return 6 mos after shutdown was X%").
 
 ____
 
