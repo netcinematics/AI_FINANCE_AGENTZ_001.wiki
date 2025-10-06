@@ -276,10 +276,18 @@ Comparing the most recent share price to the 200 day moving average can also be 
 - Highlight outlier and dislocations
 - sentiment spike
 
+### BUY/SELL SCHEDULES:
+- 5% down bail out.
+- 15% down rebuy.
+- 10% up take profit.
+
 ### TRADE ALIGNMENTS
 - 3-POINT-CONFIRMATION
 - technical/fundamental/sentimental
 - bullish/bearish trend confirmation
 - neutral_to_bullish, etc.
 - undervalued balance sheet
-- high conviction setup for: 
+
+### STRATEGY GUIDES
+- high conviction setup for: TICKER
+- place trailing stop for: TICKER at PRICE.
