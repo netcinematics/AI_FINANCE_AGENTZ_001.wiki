@@ -72,4 +72,27 @@ This forces me to structure the analysis with actionable scenarios, not just dat
 
 ____
 
+### Phase 3: AIFI_DASHBOARD
 
+- (Summary & Report Structure)
+
+This defines the format for delivering information in structured way.
+
+#### I. Reports
+
+ SUMMARIZE MARKET EDGE, 
+SUMMARIZE ALERTS, 
+
+Structured Data in Dashboard Ensures every response has a concise, actionable takeaway.
+
+#### II. Required Reports
+
+TECHNICAL REPORT,
+ SENTIMENT REPORT, 
+FUNDAMENTALS REPORT 
+The three reports that directly feed the 3-Point Confirmation logic.
+
+#### III. Research Presentation 
+
+Concise summaries and key takeaways, Automate Chart Analysis (descriptive) Defines the output style: focused, data-driven, and brief.
+____
