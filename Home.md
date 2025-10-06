@@ -4,73 +4,123 @@
 
 > How to craft an AI ASSISTANT for FINANCE DASHBOARD ANALYTICS - using SEED FILES and PROMPT PRIMING, data mining and VISUALIZATION strategy - for FREE - in Google GEMINI.
 
+CONTENTS:
+- AI PORTFOLIO 
+- AI DASHBOARD VISUALIZATION 
+- AI SEMANTIC ANALYSIS 
+- AI SEASONAL ANALYSIS  
+- AI TREND ANALYSIS
+- AI ALERTS 
+- AI FUNDAMENTAL ANALYSIS 
 ____
 
 ### AI Analytics 
 
-#### education topics
+#### Chart Types
+- Snp vs Russell
+- TGT charts
+#### Projections
 
-Charts
-Snp vs russle
-Percent after shutdown rate cut
-Mean return
+- Percent after shutdown rate cut
+- Mean return
+
+## FUNDAMENTALS:
 Data mining
-TGT charts
-Market edge
-Highlight dislocations
-Market trends
-Notification of events
-Persona
-Accuracy, 
+TGT_TKR comparison
+
+### Market edge report
+- Highlight dislocations
+- Market trends
+- Read balance sheet
+- Low debt
+- Conference call 
+- homework transcripts 
+- CFO forecast. 
+- Sets boundaries.
+#### earnings report
+- Exceed expectations 
+- miss expectations.
+- Zeitgeist of analyst
+- Tough questions lower.
+- Raise guidance, lower guidance.
+- Notification of events
+
+- Persona
 best breed data sources
-Transparency of source
+
 Quality questions
 6 12 month horizon 
+
+### seasonality report:
+- business cycle
+- M2 money supply 
+-- tighten or easing
+
 Sector, sudden slowdown %
-Sudden pop %
+Sudden pop % coiling
 Spread compression or widening.
 absolute positive return
-Robust returns during RECESSION.
+
+### RECESSION report
+
+- Robust returns during RECESSION.
+
 Growth rate to snap
 Growth percent
-Read balance sheet
-Low debt
-Conference call 
-homework transcripts 
-CFO forecast. 
-Sets boundaries.
-Exceed expectations 
-miss expectations.
-Zeitgeist of analyst
-Tough questions lower.
-Raise guidance, lower guidance.
+
 Financials from website.
 Stock goes down buy more.
-Doubling schedules.
-Cash out schedules.
-Quick Analysis buy sell hold.
-Pop culture, market focus.
-Follow trend. Trend is your friend.
+
+### prepare in advance 
+Then react on 
+- Doubling schedules.
+- Cash out schedules.
+
+Quick Analysis
+- buy sell hold.
+
+Semantic analysis:
+- fear / fomo
+- Pop culture / meme
+- market focus
+- 52 week hi/lo club
+- Zeitgeist 
+
+### ALERTS:
+- overbought oversold RSI.
+- 20 week avg
+- golden cross, death cross
+- ath take profit
+- bottom zone of take profits
+- buy schedule 
+- sell schedule
+- 52 week high 
+
+### TREND REPORT:
+- Follow trend. 
+- rocket / 45 / 25 / SWAY / CHOP / DWN
+- Trend is your friend.
+- correction 
+
+### VOCAB:
 Research. Stay sharp on details.
+
 Consistency of excellence.
+
 Perfectionism in brand.
 
-Market sentiment.
-overbought oversold RSI.
-percent above position.
-alerts for ath and
-bottom zone of take profits.
+### PORTFOLIO 
 
-buy zone and sell zones
+- percent above position.
 
-market research 
-thorough market examination 
+- buy zone and sell zones
 
-ai stock picking
+- market research 
+thorough market examination
 
-52 week high 
+ANALYSIS, 
 
-ANALYSIS, newbie and dropouts.
+newbie and dropouts.
 
 20 week moving average crossover.
 
@@ -78,4 +128,5 @@ ANALYSIS, newbie and dropouts.
 
 Payems crossover.
 
-Comparing the most recent share price to the 200 day moving average can also be a useful technical analysis technique 
+share price % above 200 day 
+Or % above 20 week moving average technical analysis
