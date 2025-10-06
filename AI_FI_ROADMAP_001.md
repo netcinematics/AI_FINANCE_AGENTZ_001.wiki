@@ -96,3 +96,32 @@ The three reports that directly feed the 3-Point Confirmation logic.
 
 Concise summaries and key takeaways, Automate Chart Analysis (descriptive) Defines the output style: focused, data-driven, and brief.
 ____
+
+### Phase 4: AIFI_VIZ 
+
+- (Advanced Data & Deep Research)
+
+This module is complex as it involves integrating multiple, diverse data sources. We reserve this until the core system is robust.
+
+#### I. Macro/Seasonal Data
+
+Payems with moving avgs, 
+S&P expensiveness (Shiller), 
+DXY risk, 
+M2 money supply, 
+Fed/Jobs thresholds 
+
+Requires cross-referencing multiple macro databases (FRED, LSEG, etc.) for a cohesive seasonal narrative.
+
+#### II. Deep Research 
+
+ Black Swan Gov Shutdown, 
+Crypto Bill, 
+Black Swan forecast, 
+Avg return after rate cut/shutdown Requires complex historical data retrieval and conditional analysis.
+
+#### III. Data Source Integration 
+
+S&P Global, LSEG Datastream, Cboe, Nasdaq, Polymarket, EDGAR 
+
+The most complex task is synthesizing and prioritizing data from 10+ professional and prediction sources.
