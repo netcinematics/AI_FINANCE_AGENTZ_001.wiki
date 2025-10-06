@@ -227,3 +227,59 @@ Payems crossover.
 
 Comparing the most recent share price to the 200 day moving average can also be a useful technical analysis technique 
  
+### TECHNICAL REPORT:
+ - overbought/oversold
+ - support/resistance
+ - volatility
+ - momentum rsi
+ - comparative to peers
+ - comparative to index
+
+### SENTIMENT REPORT:
+ - public mood
+ - news tone
+ - social media chatter
+ - fomo/fud
+ - sector momentum or rotation
+ - fear/greed/vix
+
+### SEASONAL REPORT:
+ - position in business cycle
+ - bullish/bearish
+ - green/red at week/month/year
+ - number green/red weeks
+ - trend and range numerics.
+ - M2 and FED Analysis, 
+ - easing/tightening events.
+
+### FUNDAMENTALS REPORT:
+- evaluate balance sheet
+- compare companies
+- buy/sell/hold
+- p/e ratio comparison
+
+### RECESSION REPORT:
+- fed
+- cboe
+- jobs thresholds, 
+- payems crossover 
+- how many down, how many weeks.
+- how many up, how many weeks.
+
+### ALERTS
+- ath
+- 52 week hi/lo
+- % above 20 week
+- rsi overbought/oversold
+- news event
+- upcoming event
+- Highlight outlier and dislocations
+- sentiment spike
+
+### TRADE ALIGNMENTS
+- 3-POINT-CONFIRMATION
+- technical/fundamental/sentimental
+- bullish/bearish trend confirmation
+- neutral_to_bullish, etc.
+- undervalued balance sheet
+- high conviction setup for: 
