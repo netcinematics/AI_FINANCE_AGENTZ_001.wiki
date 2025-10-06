@@ -39,4 +39,37 @@ Fomo/Fud, News Tone, Public Mood, Sentiment Spike
 
 ____
 
+### Phase 2: AIFI_MECHZ 
+(Operational Logic & Alerts)
+
+This defines the rules of engagement and the most basic, high-impact alerts. Immediate alerts provide the highest immediate value for a swing trader.
+
+#### I. Proactive Alerts 
+
+Highlight outlier and dislocations, News Event Alert, 
+Upcoming Event Alert 
+
+- This is the "Don't wait for question" mechanic—my most important job is to alert you to changes.
+
+#### II. Trade Alignments 
+
+3-POINT-CONFIRMATION 
+
+(Technical/Fundamental/Sentimental Alignment)
+ The core logic that generates a high-conviction setup. 
+
+This is the SYSTEM we are building.
+
+#### III. Core Strategy Output 
+
+Bull Case / Bear Case Thesis 
+
+This forces me to structure the analysis with actionable scenarios, not just data points.
+
+#### IV. Risk/Profit Schedules 
+
+10% up take profit, 5% down bail out, 15% down rebuy. 
+
+____
+
 
