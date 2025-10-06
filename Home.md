@@ -14,6 +14,25 @@ CONTENTS:
 - AI FUNDAMENTAL ANALYSIS 
 ____
 
+### WARNING:
+
+For educational purposes only, information may be wrong, not financial advice. No warranty. Do not use this to trade stocks or crypto. Work in progress.
+
+### HOW TO:
+
+> 1. Seed files into prompt to prime context as:
+
+- PERSONA.
+- VOCAB.
+- MECHZ.
+- DASHBOARD.
+- VIZ.
+
+> 2. Prompt for various reports:
+
+- Analyze $HOOD.
+
+
 ### AI Analytics 
 
 #### Chart Types
