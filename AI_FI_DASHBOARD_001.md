@@ -161,7 +161,7 @@ _____
 - What is the current, dominant story driving the price?
 
 ____
-
+____
 
 ## TEMPLATE_VIEWZ:
 
@@ -211,9 +211,27 @@ ____
 - **DEBT**: **[DEBT %]**.
 - [Debt Status].
 
-#### 🌎 SENTIMENT
+#### 🌎 SENTIMENTALS
 - **Consensus**: **[Strong Buy/Sell]** - Upside: **[Upside %]**.
 - **STORY**: **[Dominant Story]**.
 - **RISK**: **[Risk Name]**.
 ____
-.
+
+### 📊 EXTRA DATA
+- [Extra Metric 1 Label]: [Value].
+- [Extra Metric 2 Label]: [Value].
+- [Extra Metric 3 Label]: [Value].
+____
+
+### 📈 MA STATS:
+Current Price: $[PRICE].
+#### 20WK/100DY:
+- **SMA**: [simple moving average price 100 day].
+- **SMA %**: [sma percent off price, 100 day].
+- **EMA**: [EMA price 100 day].
+- **EMA %**: [EMA percent off price, 100 day].
+____
+
+____
+
+> END TEMPLATE TKR_EDGE.
