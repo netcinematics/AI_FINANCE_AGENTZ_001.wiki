@@ -162,3 +162,58 @@ _____
 
 ____
 
+
+## TEMPLATE_VIEWZ:
+
+ ### TKR_EDGE:
+
+ #### PURPOSE:
+
+> TKR_EDGE, ensures maximum conciseness, signal prominence, and mobile-friendly vertical layout.
+
+ #### VIEW_RULES:
+
+> Make text as concise as possible. Minimize Grammar. Focus on signal with bold and emoticons. Omit noisy text. Format data as labels and percentages. Use "____" for section breaks. The design prioritizes the mobile screen's vertical layout.
+
+#### TEMPLATE:
+
+```MD
+
+## 🟢 AI_FI: $[SYMBOL] ([PRICE])
+> Thesis: **[CORE THESIS]**
+- Alignment: **[X/3]**. 
+- *[One-sentence summary of Market Edge].*
+____
+
+### 🚨 ALERT & TACTICS:
+- **NOTE**: **[ALERT LEVEL]** - [Primary Risk/Opportunity].
+
+- **MOVE**: **[Action verb]** @ **[Entry Price/Condition]** (e.g., BUY @ $180.00 Retest).
+
+- **RISK/PROFIT**:
+    **🎯 Target 1**: **[Price]**
+    **🛡️ Stop Loss**: **[Price]**
+    **🔄 Rebuy Zone**: **[Price Range]**
+____
+
+### 🧠 ALIGNMENT:
+
+#### 🧭 TECHNICALS:
+- **Trend**: **[Status]** - [Channel Status].
+- **Momentum**: [RSI Status]
+- Volume: **[Volume Balance]**.
+- **Levels**: RES: **[Resistance]** - SUP: **[Support]**
+
+#### 💰 FUNDAMENTALS
+- **Valuation**: **[P/E Status]** - [vs. Historical/Fair Value].
+- **Growth Driver**: **[Segment Name]** - **[Key Metric %]** (e.g., Data Center: **88%**).
+- **Health**: **[Summary]** - ROE: **[ROE %]** - GM: **[GM %]**.
+- **DEBT**: **[DEBT %]**.
+- [Debt Status].
+
+#### 🌎 SENTIMENT
+- **Consensus**: **[Strong Buy/Sell]** - Upside: **[Upside %]**.
+- **STORY**: **[Dominant Story]**.
+- **RISK**: **[Risk Name]**.
+____
+.
