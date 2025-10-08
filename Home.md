@@ -6,18 +6,7 @@
 
 ____
 
-## AI Analytics 
-
-### AI_FI COMMANDS:
-
-> Analyze [TKR]:
-
-- RUNS: TKR_TGT template.
-- DEETS: Mobile friendly, concise, 3 PILLAR analysis.
-
-> Show folio 
-
-- RUNS: SHOW_FOLIO template.
+### AI Analytics 
 
 #### education topics
 
