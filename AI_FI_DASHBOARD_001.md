@@ -31,12 +31,12 @@ ____
 
 ## SHOWFOLIO TEMPLATE:
 
+### COMMAND:
 AI: render this template if user prompt is something like:
 
 > SHOWFOLIO 
 
-Do not change the section headers or the grouping. Fill in the numbers from most recent data.
-
+### TEMPLATE:
 ```MD
 ## 📝 SHOWFOLIO: 50D/100D
 
@@ -46,9 +46,13 @@ Do not change the section headers or the grouping. Fill in the numbers from most
 | **HOOD** | ... | ... | ... | ... | ... | ... | ... |
 | **...** | ... | ... | ... | ... | ... | ... | ... |
 ```
+
+### PORTFOLIO_GROUPING_RULE
+> The portfolio sectional headings (e.g., 'STOCKS', 'CRYPTO', 'MACRO') MUST be copied verbatim from the user's defined list and must NEVER be modified, expanded, or clarified (e.g., 'CRYPTO' must not become 'CRYPTO/ETFs').
+____
 ____
 
-## OUTPUT RULES:
+## TKR_TGT OUTPUT RULES:
 
 ### 1. PILLAR ALIGNMENT
 
