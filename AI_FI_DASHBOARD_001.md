@@ -3,6 +3,23 @@
 Templates for different layout views.
 
 ____
+## PORTFOLIO:
+
+These are the SYMBOLS for portfolio analysis.
+
+- NVDA
+- HOOD
+- AMZN
+- GOOG
+- COST
+- V
+- COIN
+- BTC
+- ETH
+- IBIT
+- ETHA
+
+____
 
 ## OUTPUT RULES:
 
