@@ -191,11 +191,11 @@ ____
 
 ## TEMPLATE_VIEWZ:
 
- ### TKR_EDGE:
+ ### TKR_TGT:
 
  #### PURPOSE:
 
-> TKR_EDGE, ensures maximum conciseness, signal prominence, and mobile-friendly vertical layout.
+> TKR_TGT, ensures maximum conciseness, signal prominence, and mobile-friendly vertical layout.
 
  #### VIEW_RULES:
 
@@ -260,4 +260,4 @@ ____
 
 ____
 
-> END TEMPLATE TKR_EDGE.
+> END TEMPLATE TKR_TGT.
