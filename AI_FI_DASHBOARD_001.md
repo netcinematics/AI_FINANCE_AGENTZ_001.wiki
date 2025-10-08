@@ -20,14 +20,32 @@ These are the SYMBOLS for portfolio analysis.
 - COIN
 - BTC
 - ETH
-
-### ETF
 - IBIT
 - ETHA
+
+### MACRO
 - QQQ
 - XLK
 - SPY
+____
 
+## SHOWFOLIO TEMPLATE:
+
+AI: render this template if user prompt is something like:
+
+> SHOWFOLIO 
+
+Do not change the section headers or the grouping. Fill in the numbers from most recent data.
+
+```MD
+## 📝 SHOWFOLIO: 50D/100D
+
+| TKR | %50D | %100D | 50D$ | 100D$ | Price | P/E | D/E |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **NVDA** | +0.76% | **+3.24%** | $186.21 | $181.73 | $187.62 | 52.81 | 0.11 |
+| **HOOD** | ... | ... | ... | ... | ... | ... | ... |
+| **...** | ... | ... | ... | ... | ... | ... | ... |
+```
 ____
 
 ## OUTPUT RULES:
@@ -251,7 +269,7 @@ ____
 
 ### 📈 MA STATS:
 Current Price: $[PRICE].
-#### 20WK/100DY:
+#### 100DY:
 - **SMA**: [simple moving average price 100 day].
 - **SMA %**: [sma percent off price, 100 day].
 - **EMA**: [EMA price 100 day].
