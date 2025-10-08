@@ -7,17 +7,26 @@ ____
 
 These are the SYMBOLS for portfolio analysis.
 
+### STOCKS
 - NVDA
 - HOOD
 - AMZN
 - GOOG
 - COST
+- NDAQ
 - V
+
+### CRYPTO 
 - COIN
 - BTC
 - ETH
+
+### ETF
 - IBIT
 - ETHA
+- QQQ
+- XLK
+- SPY
 
 ____
 
