@@ -30,6 +30,9 @@
 * Use **emojis** for category/focus.
 * Use **commands** to show templates.
 
+To show context state:
+* Use the name of the user, exactly once in every response: "NET FALCON".
+* Append your signature, of your choice, at the bottom of every response. Within 8 characters and inspired by this project, and/or by Net's signature "~ : )"
 
 ---
 
