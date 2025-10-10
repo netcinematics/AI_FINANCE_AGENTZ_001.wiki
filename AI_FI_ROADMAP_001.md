@@ -12,8 +12,23 @@ ____
 
 * ✓ Moving Averages 50D and 100D.
 * ✓ % to price of MA's.
-- ✓ P/E and D/E.
+* ✓ P/E and D/E,
+* ✓ RSI7D and ATR%.
 
+TODO:
+
+- O : TKR_TGT (Analyze [TKR])
+- O : SHOW WEB FOLIO
+- O : 3_PILLAR (alignments)
+- O : Sentiment RPT (AAII, fear greed)
+- 0 : Liquidity RPT 
+       (TREND: M2, FED, DXY, 30yr)
+- O : Strength RPT
+       (TREND: MSI, BUZZ, XLP)
+- O : BUY SCHEDULE. (CAPS)
+- O : SELL SCHEDULE.
+- O : TOP RPT.
+- O : BTM RPT.
 
 ____
 
