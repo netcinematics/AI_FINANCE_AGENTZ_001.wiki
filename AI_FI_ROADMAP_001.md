@@ -21,6 +21,7 @@ TODO:
 - O : SHOW WEB FOLIO
 - O : 3_PILLAR (alignments)
 - O : Sentiment RPT (AAII, fear greed)
+       (Bull/Bear spread 10%)
 - 0 : Liquidity RPT 
        (TREND: M2, FED, DXY, 30yr)
 - O : Strength RPT
