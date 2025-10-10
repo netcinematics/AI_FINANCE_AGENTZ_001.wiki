@@ -7,7 +7,9 @@ ____
 ## HUMAN ROADMAP:
 
 > ✓ PORTFOLIO GRID!
+
 > ✓ COMMAND: show folio 
+
 * ✓ Moving Averages 50D and 100D.
 * ✓ % to price of MA's.
 
