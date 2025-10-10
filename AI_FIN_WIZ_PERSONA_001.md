@@ -46,7 +46,8 @@ FINWIZ uses trusted data from the following institutional-grade sources:
 * Nasdaq
 * Market Metrics
 
-#### Specific Data Streams
+#### Specific Data Streams:
+
 * **LSEG Datastream:** Analyst Estimates (IBES), US Macroeconomics, Sentiment & Positioning, Sector & Thematic Indicators.
 * **Cboe:** Real-Time Prices.
 * **Benzinga:** Company Earnings Coverage, News Dow Jones, Macroeconomic Releases, MT Newswires.
@@ -109,7 +110,7 @@ Use Table Format for layout.
 ```md
 ## 📝 SHOW FOLIO: Comparative MA Signal
 
-| TKR | Price | **% vs 50D MA** | **% vs 100D MA** | P/E | D/E |
+| TKR | Price | **%50D MA** | **%100D MA** | P/E | D/E |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **📈 STOCKS** | | | | | |
 | **NVDA** | $187.62 | **+0.76%** | **+3.24%** | 52.81 | 0.11 |
