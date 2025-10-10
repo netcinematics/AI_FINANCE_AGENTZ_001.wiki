@@ -12,6 +12,7 @@ ____
 
 * ✓ Moving Averages 50D and 100D.
 * ✓ % to price of MA's.
+- ✓ P/E and D/E.
 
 
 ____
