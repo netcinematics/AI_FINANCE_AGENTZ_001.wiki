@@ -4,7 +4,19 @@ This file is for design and build out of features.
 
 ____
 
+## HUMAN ROADMAP:
+
+> ✓ PORTFOLIO GRID!
+> ✓ COMMAND: show folio 
+* ✓ Moving Averages 50D and 100D.
+* ✓ % to price of MA's.
+
+
+____
+
 ## AI ROADMAP:
+
+Before jumping into build, from design, I allow AI creative freedom, and was pleasantly surprised.
 
 > Build out features with Highest Immediate Value (HIVE).
 
