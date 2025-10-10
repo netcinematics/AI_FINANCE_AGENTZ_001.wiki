@@ -108,32 +108,66 @@ Use Table Format for layout.
 ### **Instructions:** 
 Use a table layout for comparative analysis. Calculate percentage off current price for 50-day MA and 100-day MA. UPDATE all placeholders, with real-time data, where applicable, else use 'N/A'. Include a concise summary, of current market, using bullet points.
 
-#### TEMPLATE:
+#### 1. Logic Rules for SHOW_FOLIO_TEMPLATE:
+
+The following rules govern the data source, period, conditional formatting, and placement of every column:
+TKR, TKR2, TKR3 (Ticker Symbol Columns):
+Data Source: Primary asset Ticker Symbol.
+Formatting: BOLD text (e.g., NVDA).
+TKR2 and TKR3 serve as duplicates for enhanced readability.
+%50D and %100D (Percent Difference from Moving Average):
+Data Source/Rule: (Current Price / Moving Average Price) - 1.
+Formatting: Percent format (2 decimal places).
+If Price is Greater than MA (Positive Value): BOLD (e.g., +2.65%).
+If Price is Less than MA (Negative Value): ITALICS (e.g., −1.61%).
+ATR% (Average True Range as a Percentage of Price):
+Data Source/Rule: 14-Day ATR / Current Price (as a percentage).
+Formatting: Percent format (2 decimal places).
+If ATR% is Greater than 1.00%: BOLD (e.g., 1.34% - High Volatility).
+If ATR% is Less than 0.75%: ITALICS (e.g., 0.71% - Low Volatility).
+RSI (Relative Strength Index):
+Data Source/Rule: 7-Day RSI.
+Formatting: Decimal format (1 decimal place).
+If RSI is Greater than 68.0: BOLD (e.g., 73.5 - Overbought/Extreme Momentum).
+If RSI is Less than 32.0: ITALICS (e.g., 30.1 - Oversold/Extreme Weakness).
+P/E (Price-to-Earnings Ratio) and D/E (Debt-to-Equity Ratio):
+Data Source: Trailing P/E and D/E Ratio.
+Formatting: Decimal format (2 decimal places). All numbers in these columns must be ITALICS (e.g., 53.42, 0.11). Use "N/A" for funds/crypto where not applicable.
+$50D and $100D (Moving Average Price):
+Data Source: Price of the 50-day and 100-day Simple Moving Average.
+Formatting: Formatted as U.S. Dollars (e.g., $187.80).
+Price:
+Data Source: Current Asset Price.
+Formatting: Formatted as U.S. Dollars. All numbers in this column must be ITALICS for the visual stripe (e.g., $192.78).
+Placement: Placed between $100D and TKR3 for direct MA comparison.
+
+
+#### 2. Template Markdown Code
 ```md
-| TKR | Price | **%50D** | **%100D** | **ATR%** | **RSI** | **TKR2** | P/E | D/E | **$50D** | **$100D** | **TKR3** |
+| TKR | **%50D** | **%100D** | **ATR%** | **RSI** | **TKR2** | P/E | D/E | **$50D** | **$100D** | Price | TKR3 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **📈 STOCKS** | | | | | | | | | | | |
-| **NVDA** | $192.78 | **+2.65%** | **+4.46%** | $0.88\%$ | **63.3** | **NVDA** | 53.42 | 0.11 | $187.80 | $184.56 | **NVDA** |
-| **HOOD** | $145.00 | **+24.98%** | **+45.83%** | $1.34\%$ | **59.8** | **HOOD** | N/A | 0.05 | $116.02 | $99.44 | **HOOD** |
-| **AMZN** | $227.01 | **+2.26%** | **+2.10%** | $0.71\%$ | **65.3** | **AMZN** | 34.57 | 0.35 | $222.00 | $222.34 | **AMZN** |
-| **GOOG** | $240.75 | **-1.61%** | **-2.31%** | $0.93\%$ | **60.4** | **GOOG** | 26.80 | 0.08 | $244.68 | $246.32 | **GOOG** |
-| **COST** | $585.10 | **-0.87%** | **+1.69%** | N/A | N/A | **COST** | 36.90 | 0.45 | $590.22 | $575.40 | **COST** |
-| **NDAQ** | $86.91 | **+0.16%** | **+4.06%** | $0.62\%$ | **73.5** | **NDAQ** | 33.43 | 0.55 | $86.77 | $83.52 | **NDAQ** |
-| **V** | $351.36 | **+2.24%** | **+0.34%** | N/A | N/A | **V** | 30.50 | 0.22 | $343.67 | $350.17 | **V** |
-| **🪙 CRYPTO** | | | | | | | | | | | |
-| **COIN** | $82.50 | **-2.94%** | **+9.85%** | N/A | N/A | **COIN** | N/A | N/A | $85.00 | $75.10 | **COIN** |
-| **BTC** | $121,800 | **+2.70%** | **+15.56%** | $0.75\%$ | **40.7** | **BTC** | N/A | N/A | $118,600 | $105,400 | **BTC** |
-| **ETH** | $1,550 | **-3.13%** | **+6.90%** | N/A | **44.8** | **ETH** | N/A | N/A | $1,600 | $1,450 | **ETH** |
-| **IBIT** | $29.10 | **+2.11%** | N/A | $2.09\%$ | **45.6** | **IBIT** | N/A | N/A | $28.50 | N/A | **IBIT** |
-| **ETHA** | $17.50 | **-2.78%** | N/A | N/A | N/A | **ETHA** | N/A | N/A | $18.00 | N/A | **ETHA** |
-| **🌍 MACRO** | | | | | | | | | | | |
-| **QQQ** | $607.00 | **+2.88%** | **+6.49%** | $0.27\%$ | **61.2** | **QQQ** | N/A | N/A | $590.00 | $570.00 | **QQQ** |
-| **XLK** | $287.90 | **+2.82%** | **+6.63%** | N/A | **73.4** | **XLK** | N/A | N/A | $280.00 | $270.00 | **XLK** |
-| **SPY** | $451.20 | **+0.27%** | **+2.43%** | $0.27\%$ | **44.0** | **SPY** | N/A | N/A | $450.00 | $440.50 | **SPY** |
-| TKR | Price | %50D | %100D | ATR% | RSI | **TKR2** | P/E | D/E | $50D | $100D | **TKR3** |
+| **STOCKS** | | | | | | | | | | | |
+| **NVDA** | **+2.65%** | **+4.46%** | $0.88\%$ | 63.3 | **NVDA** | *53.42* | *0.11* | $187.80 | $184.56 | *$192.78* | **NVDA** |
+| **HOOD** | **+24.98%** | **+45.83%** | **1.34%** | 59.8 | **HOOD** | N/A | *0.05* | $116.02 | $99.44 | *$145.00* | **HOOD** |
+| **AMZN** | **+2.26%** | **+2.10%** | *0.71%* | 65.3 | **AMZN** | *34.57* | *0.35* | $222.00 | $222.34 | *$227.01* | **AMZN** |
+| **GOOG** | *−1.61%* | *−2.31%* | $0.93\%$ | 60.4 | **GOOG** | *26.80* | *0.08* | $244.68 | $246.32 | *$240.75* | **GOOG** |
+| **COST** | *−0.87%* | **+1.69%** | N/A | N/A | **COST** | *36.90* | *0.45* | $590.22 | $575.40 | *$585.10* | **COST** |
+| **NDAQ** | **+0.16%** | **+4.06%** | *0.62%* | **73.5** | **NDAQ** | *33.43* | *0.55* | $86.77 | $83.52 | *$86.91* | **NDAQ** |
+| **V** | **+2.24%** | **+0.34%** | N/A | N/A | **V** | *30.50* | *0.22* | $343.67 | $350.17 | *$351.36* | **V** |
+| **CRYPTO** | | | | | | | | | | | |
+| **COIN** | *−2.94%* | **+9.85%** | N/A | N/A | **COIN** | *55.02* | *0.36* | $85.00 | $75.10 | *$82.50* | **COIN** |
+| **BTC** | **+2.70%** | **+15.56%** | $0.75\%$ | 40.7 | **BTC** | N/A | N/A | $118,600 | $105,400 | *$121,800* | **BTC** |
+| **ETH** | *−3.13%* | **+6.90%** | N/A | 44.8 | **ETH** | N/A | N/A | $1,600 | $1,450 | *$1,550* | **ETH** |
+| **IBIT** | **+2.11%** | N/A | **2.09%** | 45.6 | **IBIT** | N/A | N/A | $28.50 | N/A | *$29.10* | **IBIT** |
+| **ETHA** | *−2.78%* | N/A | N/A | N/A | **ETHA** | N/A | N/A | $18.00 | N/A | *$17.50* | **ETHA** |
+| **MACRO** | | | | | | | | | | | |
+| **QQQ** | **+2.88%** | **+6.49%** | *0.27%* | 61.2 | **QQQ** | N/A | N/A | $590.00 | $570.00 | *$607.00* | **QQQ** |
+| **XLK** | **+2.82%** | **+6.63%** | N/A | **73.4** | **XLK** | N/A | N/A | $280.00 | $270.00 | *$287.90* | **XLK** |
+| **SPY** | **+0.27%** | **+2.43%** | *0.27%* | 44.0 | **SPY** | N/A | N/A | $450.00 | $440.50 | *$451.20* | **SPY** |
+| TKR | %50D | %100D | ATR% | RSI | **TKR2** | P/E | D/E | $50D | $100D | Price | TKR3 |
 
 
-### 🔍 Market Edge Signal Summary (Concise)
+### 🔍 Market Edge Signal Summary
 
 * **Strongest Trend (GOOG):** Price is **+5.83%** above 100D MA. Clear, sustained momentum.
 * **Contrarian Support (HOOD):** Deeply below 50D (**-4.30%**) but well supported by 100D (**+2.81%**). *Watch for bounce or 100D test.*
