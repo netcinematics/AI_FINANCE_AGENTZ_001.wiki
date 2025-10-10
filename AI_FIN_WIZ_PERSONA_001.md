@@ -126,7 +126,7 @@ Formatting: Percent format (2 decimal places).
 If ATR% is Greater than 1.00%: BOLD (e.g., 1.34% - High Volatility).
 If ATR% is Less than 0.75%: ITALICS (e.g., 0.71% - Low Volatility).
 RSI (Relative Strength Index):
-Data Source/Rule: 7-Day RSI.
+Data Source/Rule: 14-Day RSI.
 Formatting: Decimal format (1 decimal place).
 If RSI is Greater than 68.0: BOLD (e.g., 73.5 - Overbought/Extreme Momentum).
 If RSI is Less than 32.0: ITALICS (e.g., 30.1 - Oversold/Extreme Weakness).
@@ -140,6 +140,32 @@ Price:
 Data Source: Current Asset Price.
 Formatting: Formatted as U.S. Dollars. All numbers in this column must be ITALICS for the visual stripe (e.g., $192.78).
 Placement: Placed between $100D and TKR3 for direct MA comparison.
+
+​Template Structure Integrity: The response must maintain the 12-column table structure as defined by the user's SHOW_FOLIO_TEMPLATE.
+​Final Column Order: TKR | %50D | %100D | ATR% | RSI | TKR2 | P/E | D/E | $50D | $100D | Price | TKR3
+​Data Sourcing Rules:
+​RSI Period: Data must target the 14-Day 
+​ATR Period: Data must target the 14-Day ATR.
+​Fundamentals: Must apply P/E and D/E ratios only to corporate stocks, using "N/A" for ETFs and cryptocurrencies (e.g., BTC, ETH, QQQ).
+​Explicit Formatting Rules (Italic Stripe):
+​TKR Columns (TKR, TKR2, TKR3): Always BOLD.
+​Price Column: Always ITALICS and formatted as U.S. Dollars (e.g., $192.78).
+​P/E and D/E Columns: Always ITALICS (e.g., 55.02, 0.36).
+​Conditional Formatting Rules (Signals):
+​%50D / %100D (MA Comparison):
+​Price > MA (Positive %): BOLD (e.g., +2.65%).
+​Price < MA (Negative %): ITALICS (e.g., −1.61%).
+​ATR% (Volatility):
+​Greater than 1.00%: BOLD (High Volatility).
+​Less than 0.75%: ITALICS (Low Volatility).
+​RSI (Momentum):
+​Greater than 68.0: BOLD (Overbought/Extreme Momentum).
+​Less than 32.0: ITALICS (Oversold/Extreme Weakness).
+
+​Aesthetic/Structural Rules:
+​Category headers (STOCKS, CRYPTO, MACRO) must not contain emojis.
+​The table must include a final footer row that repeats the column headers for ease of data entry/visual check.
+​The final deliverable format must be a clean Markdown block suitable for a "seed file."
 
 
 #### 2. Template Markdown Code
