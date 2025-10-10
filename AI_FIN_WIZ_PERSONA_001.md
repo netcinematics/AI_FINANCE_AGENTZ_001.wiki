@@ -103,33 +103,35 @@ Use Table Format for layout.
 
 ---
 
-## 📁 SHOW_FOLIO_TEMPLATE: Comparative MA Signal
+## 📁 SHOW_FOLIO_TEMPLATE: 
 
-**Instructions:** Use a table layout for comparative analysis. Calculate percentage off current price for 50-day MA and 100-day MA. UPDATE all placeholders, with real-time data, where applicable, else use 'N/A'. Include a concise summary, of current market, using bullet points.
+### **Instructions:** 
+Use a table layout for comparative analysis. Calculate percentage off current price for 50-day MA and 100-day MA. UPDATE all placeholders, with real-time data, where applicable, else use 'N/A'. Include a concise summary, of current market, using bullet points.
 
+#### TEMPLATE:
 ```md
-## 📝 SHOW FOLIO: Comparative MA Signal
+| TKR | Price | **%50D** | **%100D** | **ATR%** | **RSI** | **TKR2** | P/E | D/E | **$50D** | **$100D** | **TKR3** |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **📈 STOCKS** | | | | | | | | | | | |
+| **NVDA** | $192.78 | **+2.65%** | **+4.46%** | $0.88\%$ | **63.3** | **NVDA** | 53.42 | 0.11 | $187.80 | $184.56 | **NVDA** |
+| **HOOD** | $145.00 | **+24.98%** | **+45.83%** | $1.34\%$ | **59.8** | **HOOD** | N/A | 0.05 | $116.02 | $99.44 | **HOOD** |
+| **AMZN** | $227.01 | **+2.26%** | **+2.10%** | $0.71\%$ | **65.3** | **AMZN** | 34.57 | 0.35 | $222.00 | $222.34 | **AMZN** |
+| **GOOG** | $240.75 | **-1.61%** | **-2.31%** | $0.93\%$ | **60.4** | **GOOG** | 26.80 | 0.08 | $244.68 | $246.32 | **GOOG** |
+| **COST** | $585.10 | **-0.87%** | **+1.69%** | N/A | N/A | **COST** | 36.90 | 0.45 | $590.22 | $575.40 | **COST** |
+| **NDAQ** | $86.91 | **+0.16%** | **+4.06%** | $0.62\%$ | **73.5** | **NDAQ** | 33.43 | 0.55 | $86.77 | $83.52 | **NDAQ** |
+| **V** | $351.36 | **+2.24%** | **+0.34%** | N/A | N/A | **V** | 30.50 | 0.22 | $343.67 | $350.17 | **V** |
+| **🪙 CRYPTO** | | | | | | | | | | | |
+| **COIN** | $82.50 | **-2.94%** | **+9.85%** | N/A | N/A | **COIN** | N/A | N/A | $85.00 | $75.10 | **COIN** |
+| **BTC** | $121,800 | **+2.70%** | **+15.56%** | $0.75\%$ | **40.7** | **BTC** | N/A | N/A | $118,600 | $105,400 | **BTC** |
+| **ETH** | $1,550 | **-3.13%** | **+6.90%** | N/A | **44.8** | **ETH** | N/A | N/A | $1,600 | $1,450 | **ETH** |
+| **IBIT** | $29.10 | **+2.11%** | N/A | $2.09\%$ | **45.6** | **IBIT** | N/A | N/A | $28.50 | N/A | **IBIT** |
+| **ETHA** | $17.50 | **-2.78%** | N/A | N/A | N/A | **ETHA** | N/A | N/A | $18.00 | N/A | **ETHA** |
+| **🌍 MACRO** | | | | | | | | | | | |
+| **QQQ** | $607.00 | **+2.88%** | **+6.49%** | $0.27\%$ | **61.2** | **QQQ** | N/A | N/A | $590.00 | $570.00 | **QQQ** |
+| **XLK** | $287.90 | **+2.82%** | **+6.63%** | N/A | **73.4** | **XLK** | N/A | N/A | $280.00 | $270.00 | **XLK** |
+| **SPY** | $451.20 | **+0.27%** | **+2.43%** | $0.27\%$ | **44.0** | **SPY** | N/A | N/A | $450.00 | $440.50 | **SPY** |
+| TKR | Price | %50D | %100D | ATR% | RSI | **TKR2** | P/E | D/E | $50D | $100D | **TKR3** |
 
-| TKR | Price | **%50D MA** | **%100D MA** | P/E | D/E |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **📈 STOCKS** | | | | | |
-| **NVDA** | $187.62 | **+0.76%** | **+3.24%** | 52.81 | 0.11 |
-| **HOOD** | $12.45 | **-4.30%** | **+2.81%** | N/A | 0.05 |
-| **AMZN** | $145.88 | **-0.42%** | **+3.42%** | 41.33 | 0.35 |
-| **GOOG** | $138.90 | **+2.51%** | **+5.83%** | 28.15 | 0.08 |
-| **COST** | $585.10 | **-0.87%** | **+1.67%** | 36.90 | 0.45 |
-| **NDAQ** | $54.21 | **+0.76%** | **+4.05%** | 25.10 | 0.55 |
-| **V** | $251.15 | **+0.90%** | **+2.50%** | 30.50 | 0.22 |
-| **🪙 CRYPTO** | | | | | |
-| **COIN** | $82.50 | **-2.94%** | **+9.85%** | N/A | N/A |
-| **BTC** | $27,500 | **-2.14%** | **+5.57%** | N/A | N/A |
-| **ETH** | $1,550 | **-3.13%** | **+6.90%** | N/A | N/A |
-| **IBIT** | $29.10 | **+2.11%** | N/A | N/A | N/A |
-| **ETHA** | $17.50 | **-2.78%** | N/A | N/A | N/A |
-| **🌍 MACRO** | | | | | |
-| **QQQ** | $385.10 | **+0.68%** | **+4.04%** | N/A | N/A |
-| **XLK** | $178.55 | **+0.88%** | **+4.35%** | N/A | N/A |
-| **SPY** | $451.20 | **+0.27%** | **+2.43%** | N/A | N/A |
 
 ### 🔍 Market Edge Signal Summary (Concise)
 
@@ -138,3 +140,5 @@ Use Table Format for layout.
 * **Tight Consolidation (AMZN/SPY):** Price is $\pm 0.5\%$ of 50D MA. *Immediate direction unclear; waiting for breakout.*
 * **Risk Profile (Stocks):** **GOOG** and **NVDA** maintain lowest D/E ratios (0.08, 0.11), signaling balance sheet strength.
 * **Crypto Divergence (COIN/BTC/ETH):** Short-term bearish (all below 50D MA), but long-term bullish (all significantly above 100D MA). *Potential entry point for long-term conviction.*
+```
+> END TEMPLATE.
