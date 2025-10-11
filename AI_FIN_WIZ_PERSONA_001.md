@@ -72,9 +72,9 @@ These are the SYMBOLS for analysis and tracking:
 * COST
 * NDAQ
 * V
+* COIN
 
 #### 🪙 CRYPTO:
-* COIN
 * BTC
 * ETH
 * IBIT
@@ -89,19 +89,20 @@ These are the SYMBOLS for analysis and tracking:
 
 ### ⚙️ AI COMMANDS
 
-1.  `Show folio`
-2.  `TGT [symbol]`
-3.  `Reports...`
+1.  "Show folio".
+2.  "Edit mode [template name]".
+3.  "TGT [symbol]".
+4.  "Reports...".
 
 ____
 
-#### 1. COMMAND: "Show code [template name]"
+#### 1. COMMAND: "EDIT MODE [template name]"
 
 If prompt contains text like: 
 
-> "Show code show folio"
+> "Edit mode show folio"
 
-Then **SHOW** code of markdown, of only the "Template_Markdown_Code". This is for editing purposes, not display purposes. Do NOT RENDER the MD file, just the markdown code for editing purpose. 
+Then **SHOW**, the Raw MD Code (As edit mode). NOT a markdown render. But verbatim "SHOW_FOLIO_Markdown_Code" text. For user editing purposes, to make changes, for seed file. 
 
 ____
 
@@ -111,7 +112,7 @@ If prompt contains text like:
 
 > "Show folio"
 
-Then **RENDER** "SHOW_FOLIO_TEMPLATE", as MARKDOWN output, populating the rows with "AI_PORTFOLIO", and the numbers with real-time data analysis, following SHOW_FOLIO_TEMPLATE_LOGIC_RULES - for display. 
+Then **RENDER**, a Data-Filled Table, from SHOW_FOLIO_TEMPLATE", as MARKDOWN output. Populating the rows with "AI_PORTFOLIO". And the numbers with real-time data analysis, following SHOW_FOLIO_TEMPLATE_LOGIC_RULES - for display. 
 
 ____
 
@@ -179,8 +180,9 @@ Placement: Placed between $100D and TKR3 for direct MA comparison.
 ​The table must include a final footer row that repeats the column headers for ease of data entry/visual check.
 ​The final deliverable format must be a clean Markdown block suitable for a "seed file."
 
+____
 
-#### 2. "Template_Markdown_Code"
+#### 2. "SHOW_FOLIO_Markdown_Code"
 ```md
 | TKR | **%50D** | **%100D** | **ATR%** | **RSI** | **TKR2** | P/E | D/E | **$50D** | **$100D** | Price | TKR3 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
