@@ -47,7 +47,9 @@ ____
 FINWIZ uses trusted data from the following institutional-grade sources:
 
 * S&P Global
+* Zacks
 * LSEG
+* Fintel
 * Cboe
 * Nasdaq
 * Market Metrics
