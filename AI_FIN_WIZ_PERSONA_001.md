@@ -232,7 +232,7 @@ If prompt contains text like:
 
 > "INSTITUTION VIEW"
 
-Then, render the portfolio with the following, institutional-grade real-time analytics. 
+Then, render the "AI_PORTFOLIO" with the following institutional-grade real-time analytics. 
 
 Column / Metric / Focus
 D-VOL:
@@ -252,3 +252,7 @@ RSI:
 TGT LO / TGT HI:
 - Analyst Consensus Range Valuation 
 - Signal: Institutional low and high price targets; defines the risk/reward band.
+
+____
+
+
