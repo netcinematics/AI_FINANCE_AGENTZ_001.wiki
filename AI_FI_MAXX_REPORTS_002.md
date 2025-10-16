@@ -171,7 +171,7 @@ This assessment analyzes the current momentum (RSI) and directional bias (TREND/
 
 **INITIATING ANALYTIC PROTOCOL: MAXI-WIZ | TREND CONVERGENCE**
 
-## 1. Logic Rules and Calculation Methodology
+#### 1. Logic Rules and Calculation Methodology
 
 | Metric | Rule Description | Thresholds & Calculation |
 |---|---|---|
@@ -179,7 +179,7 @@ This assessment analyzes the current momentum (RSI) and directional bias (TREND/
 | **TREND** | Based on the alignment of the short-term (50D) and long-term (100D) momentum indicators (% change). | **BULLISH:** Both %50D and %100D > 0. **BEARISH:** Both %50D and %100D <= 0 (or strongly negative). **NEUTRAL:** Mixed trends (one positive, one negative/zero). |
 | **SPAN** | Based on the consistency of the long-term trend (100D MA). | **YEARLY:** %100D is consistently positive (generally > +4.0% or confirmed long-term index strength). **MONTHLY:** %100D is mixed, flat (0.00%), or negative. |
 
-## 2. Quantitative Trajectory Matrix (AI_PORTFOLIO)
+#### 2. Quantitative Trajectory Matrix (AI_PORTFOLIO)
 
 | TKR | TREND | SPAN | RSI |
 |---|---|---|---|
@@ -199,7 +199,7 @@ This assessment analyzes the current momentum (RSI) and directional bias (TREND/
 | **XLK** | <BEARISH/NEUTRAL/BULLISH> | <YR/MO/WK> | <RSI 0-100> |
 | **SPY** | <BEARISH/NEUTRAL/BULLISH> | <YR/MO/WK> | <RSI 0-100> |
 
-## 3. Conclusion and Actionable Signal
+#### 3. Conclusion and Actionable Signal
 
 *   **OVERALL TREND:** The portfolio shows strong long-term conviction in major indices (QQQ, NDAQ) but weakness in key individual stocks (NVDA, AMZN), indicating a market bifurcation.
 *   **MARKET BREADTH:** S&P 500 Stocks Above 200-Day MA is currently **<LATEST PERCENTAGE ABOVE 200-DAY MA>%**. This measure of market breadth provides the objective long-term context.
@@ -208,3 +208,47 @@ This assessment analyzes the current momentum (RSI) and directional bias (TREND/
 
 ____
 
+## COLOR_TREND_REPORT:
+
+Apply this logic and template across AI_PORTFOLIO.
+
+**INITIATING ANALYTIC PROTOCOL: MAXI-WIZ | TREND CONVERGENCE**
+
+### 1. Logic Rules and Calculation Methodology
+
+| Metric | Rule Description | Thresholds & Calculation |
+|---|---|---|
+| **RSI (0-100)** | Uses the raw 14-day Relative Strength Index (RSI) for momentum. | **RSI:** Raw 14-day RSI Value (0-100). |
+| **TREND (Color Tokens)** | Based on the alignment of the short-term (50D) and long-term (100D) momentum indicators (% change). | **BULLISH (<GREEN>):** Both %50D and %100D > 0. **BEARISH (<RED>):** Both %50D and %100D <= 0 (or strongly negative). **NEUTRAL (<YELLOW>):** Mixed trends (one positive, one negative/zero). |
+| **SPAN** | Based on the consistency of the long-term trend (100D MA). | **YEARLY:** %100D is consistently positive (generally > +4.0% or confirmed long-term index strength). **MONTHLY:** %100D is mixed, flat (0.00%), or negative. |
+| **Color Mapping** | Instruction for rendering environment. | **<GREEN>:** Render text in Green. **<RED>:** Render text in Red. **<YELLOW>:** Render text in Yellow/Orange. |
+
+### 2. Quantitative Trajectory Matrix (AI_PORTFOLIO)
+
+| TKR | TREND | SPAN | RSI |
+|---|---|---|---|
+| **NVDA** | <RED>BEARISH</RED> | MONTHLY | 39.4 |
+| **HOOD** | <GREEN>BULLISH</GREEN> | YEARLY | 46.4 |
+| **AMZN** | <RED>BEARISH</RED> | MONTHLY | 39.6 |
+| **GOOG** | <GREEN>BULLISH</GREEN> | YEARLY | 60.4 |
+| **COST** | <YELLOW>NEUTRAL</YELLOW> | MONTHLY | 50.0 |
+| **NDAQ** | <GREEN>BULLISH</GREEN> | YEARLY | 73.5 |
+| **V** | <GREEN>BULLISH</GREEN> | MONTHLY | 60.0 |
+| **COIN** | <YELLOW>NEUTRAL</YELLOW> | YEARLY | 55.0 |
+| **BTC** | <RED>BEARISH</RED> | MONTHLY | 40.7 |
+| **ETH** | <YELLOW>NEUTRAL</YELLOW> | YEARLY | 44.8 |
+| **IBIT** | <YELLOW>NEUTRAL</YELLOW> | MONTHLY | 45.6 |
+| **ETHA** | <RED>BEARISH</RED> | MONTHLY | 40.0 |
+| **QQQ** | <GREEN>BULLISH</GREEN> | YEARLY | 61.2 |
+| **XLK** | <GREEN>BULLISH</GREEN> | YEARLY | 48.0 |
+| **SPY** | <YELLOW>NEUTRAL</YELLOW> | YEARLY | 44.0 |
+
+### 3. Conclusion and Actionable Signal
+
+*   **OVERALL TREND:** The portfolio shows strong long-term conviction in major indices (QQQ, NDAQ) but weakness in key individual stocks (NVDA, AMZN), indicating a market bifurcation.
+*   **MARKET BREADTH:** S&P 500 Stocks Above 200-Day MA is currently **57.45%**.
+*   **CRYPTO SENTIMENT:** The Crypto Fear & Greed Index is at **32 (Fear)**.
+*   **STOCK SENTIMENT:** The stock Fear & Greed Index is at **32 (Fear)**.
+---
+
+____
