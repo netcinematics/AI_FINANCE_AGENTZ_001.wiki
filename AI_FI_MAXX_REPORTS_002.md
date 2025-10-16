@@ -26,25 +26,25 @@ Populate the following scripts with real-time data to determine probability and 
 
 ### Imminent Peak Report Rules 
 (The 3Ds Rule)
-Real-Time Assessment: This script relies on the Conference Board's Leading Economic Index (LEI) and its sophisticated 3Ds Rule (Diffusion Index and 6-Month Growth Rate).[1] These metrics are published monthly, providing a continuous update on the breadth and depth of economic weakness.
-Probability & Time Estimate: The criteria used (e.g., Diffusion Index \le 50) are specific quantitative thresholds designed to mimic the NBER’s criteria in real-time. Triggering the 3Ds Rule translates the current data into a high-certainty forecast for a peak occurring within the 1 to 6 Month window.[1] Furthermore, the underlying model often includes the NY Fed Recession Probability, which is published monthly and explicitly calculates the chance of recession 12 months ahead based on current yield curve data.[2, 3]
+Real-Time Assessment: This script relies on the Conference Board's Leading Economic Index (LEI) and its sophisticated 3Ds Rule (Diffusion Index and 6-Month Growth Rate). These metrics are published monthly, providing a continuous update on the breadth and depth of economic weakness.
+Probability & Time Estimate: The criteria used (e.g., Diffusion Index \le 50) are specific quantitative thresholds designed to mimic the NBER’s criteria in real-time. Triggering the 3Ds Rule translates the current data into a high-certainty forecast for a peak occurring within the 1 to 6 Month window. Furthermore, the underlying model often includes the NY Fed Recession Probability, which is published monthly and explicitly calculates the chance of recession 12 months ahead based on current yield curve data.
 
 **INITIATING ANALYTIC PROTOCOL**
 
-### 1. Indicator Input Data: Conference Board LEI [1]
+### 1. Indicator Input Data: Conference Board LEI 
 The following data points confirm the onset of economic **Collapse** by satisfying the quantitative criteria for pervasive (Diffusion) and deep (Depth/Duration) decline.
 
 | Metric | Current Reading | Critical Threshold |
 |---|---|---|
-| **LEI 6-Month Growth Rate (Annualized)** | $-5.2\%$ | $\le -4.1\%$ [1] |
-| **LEI 6-Month Diffusion Index (6M)** | $45$ | $\le 50$ [1] |
+| **LEI 6-Month Growth Rate (Annualized)** | $-5.2\%$ | $\le -4.1\%$ |
+| **LEI 6-Month Diffusion Index (6M)** | $45$ | $\le 50$ |
 | **NY Fed Recession Probability (12M Ahead)** | $55\%$ | $>$ $50\%$ (Hypothetical Critical) |
 
-### 2. Signal Confirmation: The 3Ds Rule Test [1]
+### 2. Signal Confirmation: The 3Ds Rule Test 
 The 3Ds Rule (Depth, Diffusion, Duration) is the high-certainty signaling mechanism for the NBER's peak.
 
-*   **DIFFUSION (Breadth):** The 6M Diffusion Index of $45$ is below the $50$ threshold. **Status: CONFIRMED.** This ensures the economic weakness is broadly spread across the majority of the ten leading components.[1]
-*   **DEPTH/DURATION (Magnitude):** The 6M Growth Rate of $-5.2\%$ is below the $-4.1\%$ threshold. **Status: CONFIRMED.** This indicates the contraction is significant and sustained.[1]
+*   **DIFFUSION (Breadth):** The 6M Diffusion Index of $45$ is below the $50$ threshold. **Status: CONFIRMED.** This ensures the economic weakness is broadly spread across the majority of the ten leading components.
+*   **DEPTH/DURATION (Magnitude):** The 6M Growth Rate of $-5.2\%$ is below the $-4.1\%$ threshold. **Status: CONFIRMED.** This indicates the contraction is significant and sustained.
 
 ### 3. Conclusion and Trajectory Forecast
 The simultaneous confirmation of both 3Ds criteria triggers the transition from **Euphoria** to **Collapse**.
@@ -58,7 +58,7 @@ ____
 ## 🟢 TROUGH_IMMINENT: 
 
 ### Trough Imminent Report (IJC Peak)
-Real-Time Assessment: This script relies on Initial Jobless Claims (IJC), which is a high-frequency (weekly) measure.[4] Since IJC provides one of the earliest indications of a slowdown in the pace of job destruction, it serves as a crucial signal during the "Despair" phase.[5]
+Real-Time Assessment: This script relies on Initial Jobless Claims (IJC), which is a high-frequency (weekly) measure. Since IJC provides one of the earliest indications of a slowdown in the pace of job destruction, it serves as a crucial signal during the "Despair" phase.[5]
 Probability & Time Estimate: The indicator is analyzed in real-time for a peak and sustained reversal. Historically, the peak in claims reliably occurs about two months ahead of the cyclical trough in the unemployment rate.[5] This provides the tightest, short-term time estimate (0 to 3 Months) for the economy exiting the recession.
 
 **INITIATING ANALYTIC PROTOCOL: MAXI-WIZ | TROUGH REVERSAL SIGNAL**
@@ -207,3 +207,4 @@ This assessment analyzes the current momentum (RSI) and directional bias (TREND/
 *   **STOCK SENTIMENT:** The STOCK Fear & Greed Index is at **<LATEST FEAR & GREED INDEX VALUE> (Fear/Greed)**. This sentiment reading informs the short-term reversal probability for us stocks.
 
 ____
+
