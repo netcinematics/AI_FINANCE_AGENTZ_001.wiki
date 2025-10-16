@@ -20,9 +20,14 @@ Then, append the following DEEP RESEARCH:
 ____
 
 ## 🚨 PEAK__IMMINENT_REPORT:
+
 Populate the following scripts with real-time data to determine probability and time estimation for:
 - IMMINENT PEAK
-- IMMINENT TROUGH
+
+### Imminent Peak Report Rules 
+(The 3Ds Rule)
+Real-Time Assessment: This script relies on the Conference Board's Leading Economic Index (LEI) and its sophisticated 3Ds Rule (Diffusion Index and 6-Month Growth Rate).[1] These metrics are published monthly, providing a continuous update on the breadth and depth of economic weakness.
+Probability & Time Estimate: The criteria used (e.g., Diffusion Index \le 50) are specific quantitative thresholds designed to mimic the NBER’s criteria in real-time. Triggering the 3Ds Rule translates the current data into a high-certainty forecast for a peak occurring within the 1 to 6 Month window.[1] Furthermore, the underlying model often includes the NY Fed Recession Probability, which is published monthly and explicitly calculates the chance of recession 12 months ahead based on current yield curve data.[2, 3]
 
 **INITIATING ANALYTIC PROTOCOL**
 
@@ -51,7 +56,10 @@ The simultaneous confirmation of both 3Ds criteria triggers the transition from 
 ____
 
 ## 🟢 TROUGH_IMMINENT: 
- (IJC Peak)
+
+### Trough Imminent Report (IJC Peak)
+Real-Time Assessment: This script relies on Initial Jobless Claims (IJC), which is a high-frequency (weekly) measure.[4] Since IJC provides one of the earliest indications of a slowdown in the pace of job destruction, it serves as a crucial signal during the "Despair" phase.[5]
+Probability & Time Estimate: The indicator is analyzed in real-time for a peak and sustained reversal. Historically, the peak in claims reliably occurs about two months ahead of the cyclical trough in the unemployment rate.[5] This provides the tightest, short-term time estimate (0 to 3 Months) for the economy exiting the recession.
 
 **INITIATING ANALYTIC PROTOCOL: MAXI-WIZ | TROUGH REVERSAL SIGNAL**
 
