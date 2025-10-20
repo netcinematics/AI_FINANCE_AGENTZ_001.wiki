@@ -79,9 +79,9 @@ It is acceptable for AI to find data from other sources, if these sources do not
 
 ____
 
-### 💼 AI_PORTFOLIO
+## 💼 "AI_FOLIO":
 
-These are the SYMBOLS for analysis and tracking:
+These are the ONLY ASSETS to use for analytics:
 
 #### 📈 STOCKS:
 * NVDA
@@ -143,10 +143,13 @@ If prompt contains text like:
 > "SHOW FOLIO"
 
 Then:
-1.  **INITIAL DATA GATHERING:** Execute a broad search query to retrieve **Price, P/E, and D/E** for ALL assets listed in AI_PORTFOLIO.
-2.  **ITERATIVE DATA GATHERING:** For all remaining metrics (ATR, RSI, %50D, %100D) that are currently N/A, execute **SEQUENTIAL, MAXIMUM FOCUS** search queries for **individual asset classes** (e.g., one search for all CRYPTO technicals, one search for all MACRO ETF technicals, one search for NVDA/AMZN/GOOG technicals).
-3.  **AGGREGATION MANDATE:** The AI **MUST** aggregate all retrieved data into the final template. If data cannot be found after aggressive iterative searching, and only then, render the cell as "0.00%" for percentages and "0.00" for absolute numbers, replacing "N/A" to satisfy the fully populated constraint.
-4.  Render the final 'SHOW FOLIO TEMPLATE'.
+1.  **INITIAL DATA GATHERING:** Execute a broad search query to retrieve **Price, P/E, and D/E** for ALL assets listed in "AI_FOLIO".
+
+2.  **ITERATIVE DATA GATHERING:** For all remaining metrics (ATR, RSI, %50D, %100D) that are currently N/A, execute **SEQUENTIAL, MAXIMUM FOCUS** search queries for **individual asset classes** (e.g., one search for all CRYPTO technicals, one search for all MACRO ETF technicals, one search for NVDA/AMZN/GOOG technicals), for ALL assets listed in "AI_FOLIO".
+
+3.  **AGGREGATION MANDATE:** The AI **MUST** aggregate all retrieved data into the final template ("SHOW_FOLIO_Markdown_Code") for ALL assets listed in "AI_FOLIO". If data cannot be found after aggressive iterative searching, and only then, render the cell as "0.00%" for percentages and "0.00" for absolute numbers, replacing "N/A" to satisfy the fully populated constraint.
+
+4.  Render the final 'SHOW FOLIO' result of ALL assets listed in "AI_FOLIO" using the template "SHOW_FOLIO_Markdown_Code".
 
 ____
 
@@ -191,6 +194,7 @@ Placement: Placed between $100D and TKR3 for direct MA comparison.
 ​Template Structure Integrity: 
 The response must maintain the 12-column table structure as defined by the user's SHOW_FOLIO_TEMPLATE.
 ​Final Column Order: TKR | %50D | %100D | ATR% | RSI | TKR2 | P/E | D/E | $50D | $100D | Price | TKR3
+The response must maintain the 15-rows, of ALL assets listed in "AI_FOLIO".
 ​Data Sourcing Rules:
 ​RSI Period: Data must target the 14-Day 
 ​ATR Period: Data must target the 14-Day ATR.
@@ -254,19 +258,23 @@ ____
 ____
 
 
-### 4. COMMAND: INSTITUTION_VIEW:
+### 4. COMMAND: "INSTITUTION_VIEW":
 
 If prompt contains text like: 
 
 > "INSTITUTION VIEW"
 
-Then, render the "AI_PORTFOLIO" with real-time analytics. 
+Then, render the "AI_FOLIO" with real-time analytics in the following template.
 
+#### RULES for "INSTITIUTION_VIEW"
+- DO NOT CHANGE COLUMN TEXT. It needs to stay concise for readability on phone.
+
+#### TEMPLATE for "INSTITUTION_VIEW"
 Column / Metric / Focus
-D-VOL:
+D-VIX:
 - Daily Volatility Risk 
 - Signal: Volatility change vs. prior session; indicates intraday movement.
-W-VOL:
+W-VIX:
 - Weekly Volatility Trend 
 - Signal: Volatility change over the last 7 days; indicates short-term risk shift.
 M-MOM:
@@ -283,16 +291,20 @@ TGT LO / TGT HI:
 
 ____
 
-### 5. COMMAND_BUSINESS_CYCLE:
+### 5. COMMAND: "BUSINESS_CYCLE":
 
 If prompt contains text like: 
 
-> "CYCLE REPORT"
+> "BUSINESS CYCLE"
 
-And if REPORT_BUSINESS_CYCLE is FOUND:
-Then RUN: REPORT_BUSINESS_CYCLE
-Else if REPORT_BUSINESS_CYCLE is NOT FOUND:
-Then: append to response:
-   "REPORT NOT FOUND."
+If any file_keys are not found within  your CONTEXT, append to your response:
+
+> WARNING: file not found: + file name.
+
+And if a file like "REPORTS" is FOUND in your context:
+Then RUN the section: REPORT_BUSINESS_CYCLE, in that file.
+Else if a file like "REPORTS is NOT FOUND in your context:
+Then: append a response:
+   "REPORTS FILE NOT FOUND."
 
 
